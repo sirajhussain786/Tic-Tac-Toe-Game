@@ -1,0 +1,21 @@
+.grid{
+    height: 500px;
+    width: 500px;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.turn-highlight{
+    color: white;
+}
+.reset{
+    padding: 2rem;
+    color: whitesmoke;
+    background-color: green;
+    border-radius: 10px;
+    border: none;
+    width: 500px;
+
+}
